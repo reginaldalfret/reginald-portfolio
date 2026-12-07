@@ -1,5 +1,6 @@
 "use client";
 
+/** Interactive Tor network routing and anonymity visualizer. */
 import React, { useEffect, useRef } from "react";
 import { ShieldAlert, Radio, Search, Network } from "lucide-react";
 
