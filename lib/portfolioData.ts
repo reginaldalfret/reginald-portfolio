@@ -1,3 +1,4 @@
+/** Structured portfolio data for projects, experience, education, and skills. */
 export interface Project {
   id: string;
   number: string;
