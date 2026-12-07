@@ -1,5 +1,6 @@
 "use client";
 
+/** Hero section introducing Reginald Alfret with primary actions. */
 import React from "react";
 import { motion } from "framer-motion";
 import { PORTFOLIO_DATA } from "@/lib/portfolioData";
