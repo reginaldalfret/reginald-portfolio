@@ -1,5 +1,6 @@
 "use client";
 
+/** Glassmorphic surface container primitive. */
 import React, { forwardRef } from "react";
 import { cn } from "@/lib/utils";
 import { motion, HTMLMotionProps } from "framer-motion";
