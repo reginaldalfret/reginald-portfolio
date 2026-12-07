@@ -1,3 +1,4 @@
+/** Root Next.js App Router layout configuring fonts, metadata, and global styles. */
 import type { Metadata } from "next";
 import "@/styles/globals.css";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
