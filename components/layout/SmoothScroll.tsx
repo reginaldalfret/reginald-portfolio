@@ -1,5 +1,6 @@
 "use client";
 
+/** Smooth scrolling provider wrapper for anchor navigation. */
 import { useEffect } from "react";
 import Lenis from "lenis";
 
