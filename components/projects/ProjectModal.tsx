@@ -1,5 +1,6 @@
 "use client";
 
+/** Project detail modal displaying architecture, stack, and links. */
 import React, { useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Project } from "@/lib/portfolioData";
