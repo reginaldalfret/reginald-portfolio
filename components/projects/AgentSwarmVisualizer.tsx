@@ -1,5 +1,6 @@
 "use client";
 
+/** Interactive visualizer demonstrating multi-agent swarm orchestration. */
 import React, { useEffect, useRef } from "react";
 import { Activity, Cpu, ShieldCheck, Zap } from "lucide-react";
 
