@@ -1,5 +1,6 @@
 "use client";
 
+/** Top navigation bar with section links and mobile menu. */
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
