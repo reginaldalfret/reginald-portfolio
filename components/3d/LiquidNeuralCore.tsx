@@ -1,5 +1,6 @@
 "use client";
 
+/** Interactive 3D Liquid Neural Core canvas visualization component. */
 import React, { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 
