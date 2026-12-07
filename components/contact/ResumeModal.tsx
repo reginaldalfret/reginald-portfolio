@@ -1,5 +1,6 @@
 "use client";
 
+/** Modal dialog for previewing and downloading the resume PDF. */
 import React, { useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Download, ExternalLink, FileText } from "lucide-react";
