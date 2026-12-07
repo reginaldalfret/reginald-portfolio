@@ -1,5 +1,6 @@
 "use client";
 
+/** Education history and academic background section. */
 import React from "react";
 import { motion } from "framer-motion";
 import { PORTFOLIO_DATA } from "@/lib/portfolioData";
