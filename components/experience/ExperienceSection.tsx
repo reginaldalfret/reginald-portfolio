@@ -1,5 +1,6 @@
 "use client";
 
+/** Professional experience timeline section. */
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { PORTFOLIO_DATA } from "@/lib/portfolioData";
