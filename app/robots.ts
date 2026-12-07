@@ -1,3 +1,4 @@
+/** Next.js metadata route generating robots.txt directives. */
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
