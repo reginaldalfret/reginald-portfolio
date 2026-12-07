@@ -1,3 +1,4 @@
+/** Tailwind CSS theme, colors, and animation configuration. */
 import type { Config } from "tailwindcss";
 
 const config: Config = {
