@@ -1,5 +1,6 @@
 "use client";
 
+/** Main portfolio landing page assembling all portfolio sections. */
 import React, { useState } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/hero/Hero";
