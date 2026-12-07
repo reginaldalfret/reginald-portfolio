@@ -1,5 +1,6 @@
 "use client";
 
+/** Interactive Agri-GIS spatial intelligence project visualizer. */
 import React, { useEffect, useRef } from "react";
 import { Sprout, Layers, BarChart3, CloudSun } from "lucide-react";
 
