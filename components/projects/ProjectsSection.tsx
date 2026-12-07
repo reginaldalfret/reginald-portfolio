@@ -1,5 +1,6 @@
 "use client";
 
+/** Featured projects grid with interactive visualizers and modals. */
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { PORTFOLIO_DATA, Project } from "@/lib/portfolioData";
