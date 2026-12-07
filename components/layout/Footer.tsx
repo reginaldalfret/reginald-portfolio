@@ -1,5 +1,6 @@
 "use client";
 
+/** Site footer with navigation and social links. */
 import React from "react";
 import { PORTFOLIO_DATA } from "@/lib/portfolioData";
 import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
