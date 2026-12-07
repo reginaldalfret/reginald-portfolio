@@ -1,5 +1,6 @@
 "use client";
 
+/** Ambient background lighting decorative layer. */
 import React, { useEffect, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 
