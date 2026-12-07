@@ -1,3 +1,4 @@
+/** Global Tailwind directives, CSS custom properties, and base styles. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
