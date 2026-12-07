@@ -1,3 +1,4 @@
+/** Next.js metadata route generating sitemap.xml entries. */
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
