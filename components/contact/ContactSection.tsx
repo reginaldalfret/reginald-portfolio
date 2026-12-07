@@ -1,5 +1,6 @@
 "use client";
 
+/** Contact section with direct links and resume modal trigger. */
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { PORTFOLIO_DATA } from "@/lib/portfolioData";
