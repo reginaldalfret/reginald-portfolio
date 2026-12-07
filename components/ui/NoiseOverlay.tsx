@@ -1,5 +1,6 @@
 "use client";
 
+/** Subtle SVG/CSS noise texture overlay component. */
 import React from "react";
 
 export function NoiseOverlay() {
